@@ -1,0 +1,60 @@
+Which of the following commands is given to reboot the computer?
+Ctrl+Alt+Del
+
+BIOS stands for __?
+Basic Input Output System
+
+Unwanted repetitious messages, such as unsolicited bulk e-mail is known as__?
+Spam
+
+IBM stands for__?
+International Business Machines
+
+MSIC stands for _?
+Medium Scale Integrated Circuits
+
+What converts an entire program into machine language ?
+Compiler
+
+A normal CD- ROM usually can store up to _____data?
+680 MB
+
+The basic goal of computer process is to convert data into ___?
+Information
+
+Joshy, Perfumes are examples of __?
+Viuses
+
+The amount of vertical space between lines of text in a document is called__?
+Line Spacing
+
+A fault in a computer program which prevents it from working correctly is known as__?
+Bug
+
+A program that performs a useful task while simultaneously allowing destructive acts is __?
+Trojan Horse
+
+Computers manipulate data in many ways, and this manipulation is called__?
+Processing
+
+A DVD is an example of an__?
+Optical Disc
+
+What is correcting errors in a program called ?
+Debugging
+
+A computer program that converts an entire program into machine language atone time is called__?
+Characters
+
+Which type of storage device is a BIOS ?
+Primary
+
+Which is most common tool used to restrict access to computer system?
+Passwords
+
+First page of Website is termed as__?
+Homepage
+
+What are Light pen and joystick ?
+Input Devices
+
